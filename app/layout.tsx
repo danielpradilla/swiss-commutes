@@ -31,6 +31,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en-CH">
+      <head>
+        <script data-cfasync="false" async src="https://www.googletagmanager.com/gtag/js?id=G-XYG5QF5DZL"></script>
+        <script data-cfasync="false" dangerouslySetInnerHTML={{ __html: `
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          if (window.self === window.top) gtag('config', 'G-XYG5QF5DZL');
+        ` }} />
+      </head>
       <body>{children}</body>
     </html>
   );
